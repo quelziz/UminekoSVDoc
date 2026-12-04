@@ -5,13 +5,11 @@
 **A complete, byte-level description of every file the Umineko Project PC port writes to disk,**
 **plus every `ons.cfg` option and the recipes for editing your progress by hand.**
 
-![Engine](https://img.shields.io/badge/engine-ONScripter--RU-b3263f)
-![Save format](https://img.shields.io/badge/save%20format-RONS%204.0-d9b45a)
-![Script](https://img.shields.io/badge/script-EP1%E2%80%938%20(English)-6c4a8a)
-![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-3a6ea5)
+**These files were analyzed using Claude. I’m publishing this because I was frustrated that there wasn't any documentation available for this game.**
+
 
 </div>
-**the files were analised by Claude, im publishing this bc i were frustrated that there were no docks for this game**
+
 
 ---
 
