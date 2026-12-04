@@ -1,6 +1,6 @@
 <div align="center">
 
-# Umineko Project — Save File Format Reference
+# Umineko Project Save Docs
 
 **A complete, byte-level description of every file the Umineko Project PC port writes to disk,**
 **plus every `ons.cfg` option and the recipes for editing your progress by hand.**
@@ -11,6 +11,7 @@
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-3a6ea5)
 
 </div>
+**the files were analised by Claude, im publishing this bc i were frustrated that there were no docks for this game**
 
 ---
 
